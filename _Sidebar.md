@@ -5,6 +5,7 @@
 - [Features](Features)
 - [Settings](Settings)
 - [Safety and Privacy](Safety-and-Privacy)
+- [FAQ](FAQ)
 - [Troubleshooting](Troubleshooting)
 - [Testing v1.2](Testing-v1.2)
 

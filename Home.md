@@ -14,6 +14,7 @@ Multi Alt by Triple DDD is a free, open-source Roblox multi-account launcher for
 | [Features](Features) | Home, Accounts, Launch all, Follow/Join, tray icon |
 | [Settings](Settings) | Every setting explained, and which ones are off by default |
 | [Safety and Privacy](Safety-and-Privacy) | Where your data lives and what Multi Alt sends where |
+| [FAQ](FAQ) | Is it safe, can I get banned, does it work with Bloxstrap, and more |
 | [Troubleshooting](Troubleshooting) | Common problems and fixes |
 | [Testing v1.2](Testing-v1.2) | A checklist for testing the new Roblox update settings |
 
