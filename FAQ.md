@@ -15,6 +15,9 @@ Your logins are encrypted on your PC with Windows' own protection (DPAPI) and on
 ### How many accounts can I run at once?
 That depends on your PC. Each Roblox client uses roughly 1 to 2 GB of RAM. To fit more, use the **RAM cap**, **FPS cap** and **Lower priority** settings, and lower Roblox's graphics quality.
 
+### Why does only one Roblox stay open?
+You're probably on a version older than v1.3. See [Troubleshooting](Troubleshooting).
+
 ### Does it work with Bloxstrap or Fishstrap?
 Yes. If one of them handles Roblox links on your PC, Multi Alt launches through it.
 
@@ -25,7 +28,7 @@ No. It's Windows only.
 No. It's one exe. Put it anywhere and run it. Your data is kept in `%APPDATA%\MultiAlt`.
 
 ### How do I update?
-When a new version is out, a gold **Update available** button appears in the app. It opens the Releases page. Download the new exe and replace the old one. Your accounts and settings stay.
+When a new version is out, a gold **Update available** button appears in the app. It opens the Releases page. Download the new exe, exit the old one (tray icon → **Exit**) and replace it. Your accounts and settings stay.
 
 ### Does Anti-AFK cheat?
 No. It just presses Space in idle clients every 15 minutes, like you would. It's off by default.

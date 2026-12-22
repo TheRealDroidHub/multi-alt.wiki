@@ -1,6 +1,6 @@
 # Settings
 
-Everything that changes Roblox files or closes programs is **off by default**.
+Everything that changes Roblox files is **off by default**. The only program Multi Alt closes without a setting or asking you is the hidden background copy of Roblox (see [Features](Features#launching)).
 
 ## Performance
 
@@ -10,7 +10,7 @@ Everything that changes Roblox files or closes programs is **off by default**.
 | Free memory now | Button | Trims every client's memory once. It grows back as they need it. |
 | FPS cap | Off | Writes a frame rate limit into Roblox's own settings file. It's applied again before every launch and after a Roblox update. |
 | Lower priority for background clients | **On** | Keeps the client you're playing smooth. |
-| Anti-AFK | Off | Taps Space in idle clients every 15 minutes so Roblox doesn't kick them. It's a normal key press, not code injected into Roblox. |
+| Anti-AFK | Off | Taps Space in idle clients every 15 minutes so Roblox doesn't kick them. It waits while you're using your mouse or keyboard. It's a normal key press, not code injected into Roblox. |
 
 ## Clients
 
@@ -19,7 +19,7 @@ Everything that changes Roblox files or closes programs is **off by default**.
 | Auto-rejoin | Off | Relaunches a client that closes by itself. Max 2 times per account in 8 minutes, then it stops for that account. |
 | Mute Roblox | Off | Hard-mutes every client in the Windows volume mixer. Unmutes when you untick it or close Multi Alt. |
 
-## Roblox updates (new in v1.2)
+## Roblox updates
 
 | Setting | Default | What it does |
 |---|---|---|

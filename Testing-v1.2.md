@@ -1,6 +1,6 @@
 # Testing v1.2
 
-The new Roblox update settings are the riskiest part of v1.2, so here's a safe way to try them. Use **one throwaway account**, and don't have any game progress you care about open.
+These settings came in v1.2 and work the same in later versions. They're the riskiest part of it, so here's a safe way to try them. Use **one throwaway account**, and don't have any game progress you care about open.
 
 ## Before you start
 - [ ] Close all Roblox windows, including Roblox Studio.

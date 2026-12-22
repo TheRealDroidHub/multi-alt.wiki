@@ -15,6 +15,10 @@
 
 ## Launching
 - **Launch all** starts the ticked accounts one at a time. **Stop launching** clears the queue.
+- The same account is never opened twice, even if you press **Play** more than once.
+- If an account doesn't open, Multi Alt tries it once more after the others, then tells you which ones couldn't launch.
+- **Roblox's hidden copy:** Roblox can keep a copy of itself running in the background with no window. It stops more than one client from staying open, so Multi Alt closes it when it starts and before it launches.
+- If you opened Roblox yourself before Multi Alt, it asks before closing that Roblox, because only one client could run otherwise.
 - The **Game link** box accepts game links, place IDs and private server links (links with `privateServerLinkCode`).
 - **Follow/Join:** type a username or user ID, and every ticked account joins the game that player is in. It only works when the player's settings allow joins.
 - Multi Alt starts the current Roblox version straight from its install folder, so Roblox's blue update screen never closes your alts. If Bloxstrap, Fishstrap or another launcher handles Roblox links, launches go through it instead.
